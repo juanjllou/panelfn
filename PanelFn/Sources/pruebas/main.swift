@@ -129,7 +129,7 @@ do {
     espera(s.gestos.last?.accion.valor == "Mail", "config conserva lo del usuario")
     let g = Config().gestos
     espera(g.first { $0.letra == "G" }?.accion == Accion(.app, "Google Chrome"), "G abre Chrome")
-    espera(g.first { $0.letra == "S" }?.accion == Accion(.app, "Safari"), "S abre Safari")
+    espera(g.first { $0.letra == "S" }?.accion == Accion(.app, "Spotify"), "S abre Spotify")
     let usadas = Reconocedor(usar: g.filter { $0.accion.tipo != .ninguna }.map(\.letra))
     espera(Reconocedor.fabrica("G").first.map { usadas.reconocer($0)?.letra == "G" } ?? false, "la G de fábrica se reconoce")
     espera(usadas.reconocer(Reconocedor.fabrica("C")[0])?.letra == "C", "la C no se confunde con la G")

@@ -111,7 +111,7 @@ public struct Config: Codable, Equatable, Sendable {
         Gesto("M", Accion(.app, "Mail")),
         Gesto("N", Accion(.app, "Notes")),
         Gesto("O", Accion(.ninguna)),
-        Gesto("S", Accion(.app, "Safari")),
+        Gesto("S", Accion(.app, "Spotify")),
         Gesto("V", Accion(.ninguna)),
         Gesto("W", Accion(.app, "WhatsApp")),
         Gesto("Z", Accion(.ninguna)),

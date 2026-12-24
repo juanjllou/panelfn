@@ -14,7 +14,7 @@ Sostén **Fn** y usa el trackpad como mesa de mandos: brillo y volumen en los bo
 | Centro | Traza una letra sin levantar el dedo |
 | Abajo al medio (⚙) | Un toque corto abre los ajustes |
 
-Letras de fábrica: **C** Calendario, **G** Google Chrome, **M** Mail, **N** Notas, **S** Safari, **W** WhatsApp. L, O, V y Z están libres.
+Letras de fábrica: **C** Calendario, **G** Google Chrome, **M** Mail, **N** Notas, **S** Spotify, **W** WhatsApp. L, O, V y Z están libres.
 
 ## Instalar con Claude Code
 
