@@ -94,7 +94,8 @@ private struct EditorAccion: View {
 private struct Botones: View {
     @ObservedObject var m: Modelo
     static let iconos = ["safari.fill", "terminal.fill", "waveform", "hifispeaker.2.fill", "sparkles", "music.note", "message.fill", "camera.viewfinder",
-                         "envelope.fill", "calendar", "globe", "folder.fill", "note.text", "lock.fill", "moon.fill", "bolt.fill", "star.fill"]
+                         "envelope.fill", "calendar", "globe", "folder.fill", "note.text", "lock.fill", "moon.fill", "bolt.fill", "star.fill",
+                         "doc.on.doc.fill", "clipboard.fill", "link"]
     var body: some View {
         Form {
             Section("De izquierda a derecha en el trackpad") {

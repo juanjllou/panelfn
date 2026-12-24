@@ -45,6 +45,7 @@ Si al soltar Fn se abren los emojis o el dictado: Ajustes del Sistema › Teclad
 Personalízalo como quieras. Lo más común se cambia en **Ajustes** (el ⚙ del panel o el ícono de la barra de menú), sin tocar el código:
 
 - **Botones**: de 4 a 6. Pueden abrir tu IA (Claude, ChatGPT, Gemini, Copilot, Perplexity o Grok), una app o un enlace, correr un Atajo de Apple, oprimir teclas, abrir una Terminal nueva o pausar los Sonos. Las apps se escriben como las conoces: "Notas", "Chrome", "Spotify".
+  - Por ejemplo, para copiar y pegar: elige "Oprimir teclas" y escribe `cmd+c` en un botón y `cmd+v` en otro. Las teclas se envían al soltar Fn.
 - **Barras de los lados**: volumen, brillo, desplazar la página o ninguna.
 - **Gestos**: qué abre cada letra. **Grabar** le enseña tu forma de trazarla y **Agregar y grabar** suma cualquier otra letra o número.
 - **General**: la tecla (Fn u Option) y cuánto hay que sostenerla.
