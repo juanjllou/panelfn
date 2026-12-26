@@ -25,7 +25,8 @@ Copia el texto de [PROMPT.md](PROMPT.md) y pégalo en Claude Code. Él descarga 
 Necesitas macOS 13 o más nuevo, un trackpad y las herramientas de Apple (`xcode-select --install`). No hace falta Xcode.
 
 ```
-git clone https://github.com/juanjllou/panelfn.git ~/PanelFn
+curl -fL https://github.com/juanjllou/panelfn/releases/latest/download/panelfn.zip -o /tmp/panelfn.zip
+unzip -q /tmp/panelfn.zip -d ~
 cd ~/PanelFn
 ./compilar.sh pruebas     # opcional: pruebas de la lógica
 ./compilar.sh instalar    # compila, copia a Aplicaciones y abre la app
