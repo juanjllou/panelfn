@@ -10,7 +10,15 @@ F="$R/PanelFn/Sources"
 ID=co.myzima.panelfn
 MODO="${1:-compilar}"
 case "$MODO" in compilar|pruebas|instalar) ;; *) echo "Uso: ./compilar.sh [pruebas|instalar]"; exit 2 ;; esac
-xcrun --find swiftc >/dev/null 2>&1 || { echo "Faltan las herramientas de Apple. Corre: xcode-select --install"; exit 1; }
+# A veces el Mac tiene las herramientas pero apunta a un Xcode que ya no está. Se usan solo aquí, sin cambiar el ajuste del Mac.
+clt="${HERRAMIENTAS:-/Library/Developer/CommandLineTools}"
+if ! xcrun --find swiftc >/dev/null 2>&1 && [ -x "$clt/usr/bin/swiftc" ]; then export DEVELOPER_DIR="$clt"; fi
+motivo="$(xcrun --find swiftc 2>&1 >/dev/null)" || {
+  echo "Faltan las herramientas de Apple. Corre: xcode-select --install"
+  echo "Si dice que ya están instaladas, actualízalas en Ajustes del Sistema > General > Actualización de software."
+  echo "Detalle: $motivo"
+  exit 1
+}
 
 compila() {      # $1 = programa (PanelFn o pruebas)
   local D="$R/build/$1" OPC

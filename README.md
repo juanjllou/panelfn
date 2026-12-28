@@ -22,7 +22,7 @@ Copia el texto de [PROMPT.md](PROMPT.md) y pégalo en Claude Code. Él descarga 
 
 ## Instalar a mano
 
-Necesitas macOS 13 o más nuevo, un trackpad y las herramientas de Apple (`xcode-select --install`). No hace falta Xcode.
+Necesitas macOS 13 o más nuevo, un trackpad y las herramientas de Apple (`xcode-select --install`). No hace falta Xcode. Si dice que ya están instaladas pero la instalación no las encuentra, actualízalas en Ajustes del Sistema › General › Actualización de software.
 
 ```
 curl -fL https://github.com/juanjllou/panelfn/releases/latest/download/panelfn.zip -o /tmp/panelfn.zip
